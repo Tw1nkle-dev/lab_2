@@ -1,0 +1,264 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+    color: #1f2937;
+    background-color: #f1f5f9;
+}
+
+header {
+    padding: 32px 16px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #1e3a8a;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+}
+
+h2 {
+    margin: 0 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #bfdbfe;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+
+.subtitle {
+    margin: 0;
+    color: #dbeafe;
+}
+
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.card p {
+    margin: 0;
+}
+
+
+#about {
+    grid-column: 1 / -1;
+}
+
+#contacts {
+    padding: 16px;
+    text-align: center;
+    border-top: 3px solid #1e3a8a;
+    background-color: #e2e8f0;
+}
+
+#contacts p {
+    margin: 0;
+}
+
+
+a[href^="https"] {
+    color: #1d4ed8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+a:hover {
+    text-decoration: underline;
+}
+
+.card:hover {
+    border-color: #1d4ed8;
+}
+
+li:first-child {
+    font-weight: bold;
+}
+
+
+@media (max-width: 600px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+
+#theme-toggle {
+    margin-top: 16px;
+    padding: 8px 20px;
+    border: 1px solid #dbeafe;
+    border-radius: 20px;
+    font: inherit;
+    color: #ffffff;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#theme-toggle:hover {
+    background-color: #1d4ed8;
+}
+
+#reviews {
+    grid-column: 1 / -1;
+}
+
+.comment {
+    margin-top: 12px;
+    padding: 12px 16px;
+    border-left: 4px solid #1d4ed8;
+    background-color: #f8fafc;
+}
+
+.comment h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.comment-email {
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+#storage-info {
+    max-width: 900px;
+    margin: 12px auto 0;
+    font-size: 0.8rem;
+    text-align: left;
+    word-break: break-all;
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-color: rgba(15, 23, 42, 0.6);
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-window {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    padding: 24px;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.modal-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    border: none;
+    font-size: 1.5rem;
+    color: inherit;
+    background: none;
+    cursor: pointer;
+}
+
+.modal-window label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.modal-window input,
+.modal-window textarea {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.modal-window button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #1d4ed8;
+    cursor: pointer;
+}
+
+
+body.dark {
+    color: #e2e8f0;
+    background-color: #0f172a;
+}
+
+body.dark header {
+    background-color: #020617;
+}
+
+body.dark h2 {
+    color: #93c5fd;
+    border-bottom-color: #334155;
+}
+
+body.dark .card,
+body.dark .modal-window {
+    border-color: #334155;
+    background-color: #1e293b;
+}
+
+body.dark .comment {
+    background-color: #0f172a;
+}
+
+body.dark .comment-email {
+    color: #94a3b8;
+}
+
+body.dark #contacts {
+    border-top-color: #1d4ed8;
+    background-color: #020617;
+}
+
+body.dark a[href^="https"] {
+    color: #93c5fd;
+}
+
+body.dark input,
+body.dark textarea {
+    border-color: #475569;
+    color: #e2e8f0;
+    background-color: #0f172a;
+}

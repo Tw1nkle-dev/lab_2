@@ -2,21 +2,29 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Резюме </title>
+    <style>
+        h2 {
+            color: #1d4ed8;
+        }
+    </style>
 </head>
 <body>
     <header>
         <h1>Пркопик Віктор</h1>
-        <p>Студент, НУЛП, група КБ-308</p>
+        <p class="subtitle" style="font-style: italic;">Студент, НУЛП, група КБ-308</p>
+        <button id="theme-toggle" type="button">Нічна тема</button>
     </header>
 
-    <main>
-        <section>
+    <main class="layout">
+        <section class="card" id="about">
             <h2>Про себе</h2>
             <p>Пу-пу-пу , здати сесію я хочу </p>
         </section>
 
-        <section>
+        <section class="card">
             <h2>Досвід</h2>
             <ul>
                 <li>догляд за котиками</li>
@@ -24,14 +32,44 @@
             </ul>
         </section>
 
-        <section>
+        <section class="card">
             <h2>Освіта</h2>
             <p>НУ «Львівська політехніка», 2023 — дотепер</p>
         </section>
+
+        <section class="card" id="reviews">
+            <h2>Відгуки роботодавців</h2>
+            <div id="comments-list"></div>
+        </section>
     </main>
 
-    <footer>
+    <footer id="contacts">
         <p>Контакти: <a href="https://t.me/Tw1nkl3330">tg</a></p>
+        <div id="storage-info"></div>
     </footer>
+
+    <div class="modal" id="feedback-modal">
+        <div class="modal-window">
+            <button class="modal-close" id="modal-close" type="button">&times;</button>
+            <h2>Зворотний зв'язок</h2>
+            <form action="https://formspree.io/f/moewaynr" method="POST">
+                <label>Ім'я
+                    <input type="text" name="name" required>
+                </label>
+                <label>Email
+                    <input type="email" name="email" required>
+                </label>
+                <label>Номер телефону
+                    <input type="tel" name="phone">
+                </label>
+                <label>Повідомлення
+                    <textarea name="message" rows="4"></textarea>
+                </label>
+                <button type="submit">Надіслати</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
